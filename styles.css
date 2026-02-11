@@ -1,0 +1,116 @@
+/*mobile-first*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 20px;
+}
+header h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+section {
+    border: solid 2px black;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+
+label {
+    font-weight: bold;
+
+}
+input , select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+button{
+    padding: 10px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0b4ad2;
+}
+/*card de la dépense*/
+.card{
+    display: flex;
+    justify-content: space-between;
+    background: #f2f2f2;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+/*différencier les types des dépenses par couleur*/
+.alimentation{
+    border-left: 5px solid green;
+}
+.transport{
+    border-left: 5px solid blue;
+}
+.loisirs{
+    border-left: 5px solid orange;
+}
+.autre{
+    border-left: 5px solid red;
+}
+
+/*liste des dépenses*/
+#expenses {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* moitié  */ 
+/* Tablettes (≥600px) */
+ @media (min-width: 600px) 
+{ form { 
+    flex-direction: row;
+    flex-wrap: wrap; gap: 15px;
+     } 
+
+    input, select { 
+        flex: 1 1 48%;
+     
+    } 
+    button {
+         flex: 1 1 100%;
+         } 
+    section {
+         max-width: 700px; 
+        } 
+        } 
+
+/* Ordinateurs (≥1024px) */
+ @media (min-width: 1024px) 
+ { body { 
+    padding: 40px; } 
+ section { 
+    max-width: 900px; } 
+ #expenses { 
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px; } 
+.card { 
+      flex: 1 1 45%; 
+    
+}
+ }

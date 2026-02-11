@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <!--Titre-->
+    <header>
+        <h1>Expense Tracker</h1>
+    </header>
+    <!--Section Formulaire-->
+    <section>
+        <h2>Ajouter une dépense</h2><br>
+        <form id="expense-form">
+            <!--Nom de la déponse-->
+            <div>
+                <label for="name"> Nom de la dépense :</label><br>
+                <input type="text" id="name" placeholder="Nom de dépense" required>
+            </div>
+            <br>
+            <!--Montant-->
+            <div>
+                <label for="amount">Montant :</label><br>
+                <input type="number" id="amount"  placeholder="Montant" required>
+            </div>
+            <br>
+            <!--Type de déponse-->
+            <div>
+                <label for="type">Type :</label><br>
+                <select id="type" name="type">
+                   <option  class="">--Choisir un type--</option>
+                   <option  class="alimentation">Alimentation</option>
+                   <option  class="transport">Transport</option>
+                   <option  class="loisirs">Loisirs</option> 
+                   <option  class="autre">Autre</option>
+                </select>
+            </div>
+            <br>            
+            <button type="submit">Ajouter</button>
+        </form>
+    </section>
+    <!--les déponses seront affichées ici-->
+    <section id="list">
+        <h2>Liste des dépenses</h2>
+        <div id="expenses"></div>
+    </section>
+    <!--calcule totale des dépenses-->
+    <section id="totalAmount">
+        <h2>Total :</h2><br>
+        <p><span id="totalAmount">0.000 DT</span></p>
+    </section>
+
+   <script src="script.js"></script> 
+</body>
+</html>
